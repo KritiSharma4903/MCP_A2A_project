@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-agents
+langchain-mcp-adapters
+fastapi
+uvicorn
+python-dotenv
+pydantic
